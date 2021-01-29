@@ -8,8 +8,6 @@ Vårt spel är en endless runner där du är Jesus som åker snowboard och gör 
 
 ### Bakgrund
 
-> Här beskriver du den teknik du har använt och motiverar detta. Berätta om ditt planeringsarbete. Redovisa din planering och dess delar. Tester och feedback-arbete.
-
 Arbetet började i ALC där vi i grupper brainstormade olika spel ideér, men vi bestämde oss till slut att göra en endless runner där styr Jesus som åker snowboard. Sedan började kodandet, först så strukturerade vi upp med att sätta upp en scenhanterare samt baserna för Phaser. Från början så hjälptes jag och Malte åt med att koda spelet i några lektioner. Sedan så gjorde jag pause och startmenyn. 
 
 ### Positiva erfarenheter
