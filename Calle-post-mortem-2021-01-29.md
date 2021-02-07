@@ -12,12 +12,14 @@ Arbetet började i ALC där vi i grupper brainstormade olika spel ideér, men vi
 
 ### Positiva erfarenheter
 
-> Här beskriver du vad som har gått bra i ditt projekt och analyserar varför.
+Det som jag tyckte var bra är att jag lärde mig nya grejer av Malte vilket hjälpte mig med mitt arbete, men som jag tror även kommer underlätta framtida arbeten.
 
 ### Negativa erfarenheter
 
-> Här beskriver du det som du anser har gått mindre bra med ditt projekt och analyserar hur du kan undvika detta i framtida projekt.
+Men det negativa var Malte har otroligt mycket mer kunskap inom programmering vilket som ledde till att han gjorde allting medans jag mest kollade på. Sedan när jag väl började göra pausescenerna låg jag efter och hälften av tiden så förstod jag inte Maltes kod. Jag känner att jag skulle få mer utav detta projekt om jag hade jobbat med någon som har samma kunskapsnivå som mig.
 
 ### Sammanfattning
 
 > Här redovisar du dina slutsatser, erfarenheter och lärdomar. Reflektera över din produkt och dess/dina utvecklingsmöjligheter. Vad kan vidareutvecklas och finns det utrymme att bygga vidare på projektet?
+
+Vårt spel blev dock väldigt bra, allting fungerar som det ska och spelet är kul. Grafiken är också oerhört snygg. Det som dock skulle kunna utvecklas är scenerna som jag skapade, de är inte så attraktiva och passar inte riktigt in till spelet, glömde även att lägga till en endscene. Det som kan vidareutvecklas i själv spelet är kanske nya "skins" till karaktären som man kan låsa upp, eller att man kan plocka upp grejer för att till exempel åka snabbare eller plocka upp mynt. 
