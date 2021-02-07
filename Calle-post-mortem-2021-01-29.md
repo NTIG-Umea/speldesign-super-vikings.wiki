@@ -20,6 +20,4 @@ Men det negativa var Malte har otroligt mycket mer kunskap inom programmering vi
 
 ### Sammanfattning
 
-> Här redovisar du dina slutsatser, erfarenheter och lärdomar. Reflektera över din produkt och dess/dina utvecklingsmöjligheter. Vad kan vidareutvecklas och finns det utrymme att bygga vidare på projektet?
-
 Vårt spel blev dock väldigt bra, allting fungerar som det ska och spelet är kul. Grafiken är också oerhört snygg. Det som dock skulle kunna utvecklas är scenerna som jag skapade, de är inte så attraktiva och passar inte riktigt in till spelet, glömde även att lägga till en endscene. Det som kan vidareutvecklas i själv spelet är kanske nya "skins" till karaktären som man kan låsa upp, eller att man kan plocka upp grejer för att till exempel åka snabbare eller plocka upp mynt. 
